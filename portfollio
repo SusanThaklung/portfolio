@@ -12,7 +12,7 @@
 <body>
 
     <header>
-        <h1 id="title">My Portfolio</h1>
+        <h1 id="title">Susan's Portfolio</h1>
         <button id="changeBtn">Change Background</button>
 
         <button id="addProject">My New Project</button>
