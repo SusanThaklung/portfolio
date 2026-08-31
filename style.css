@@ -2,11 +2,6 @@ body {
     background-color: rgb(11, 230, 135);
 }
 
-h1 {
-    color: blue;
-    font-size: 50px;
-}
-
 .skill {
     color: maroon;
     font-size: 10px;
@@ -29,7 +24,7 @@ h1 {
 }
 
 .dark {
-    background-color: whitesmoke;
+    background-color: #111;
     color: white;
 }
 

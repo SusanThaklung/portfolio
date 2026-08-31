@@ -276,8 +276,6 @@ form.addEventListener("submit", function(event) {
 
 });
 
-
-
 const nameField = document.getElementById("name");
 
 const preview = document.getElementById("preview");
@@ -288,18 +286,89 @@ nameField.addEventListener("input", function() {
 
 });
 
-
-
 const addProject = document.getElementById("addProject");
-
 const projectsSection = document.getElementById("projects");
 
 addProject.addEventListener("click", function() {
 
     const newProject = document.createElement("article");
 
-    newProject.textContent = "My New Project";
+newProject.classList.add("project");
+
+    newProject.innerHTML = `
+        <h3>My New Project</h3>
+        <p>This project was added using JavaScript.</p>
+    `;
 
     projectsSection.appendChild(newProject);
 
+    console.log("Project added!");
+
 });
+
+const projectBox = document.getElementById("projectBox");
+
+console.log(projectBox.firstElementChild);
+console.log(projectBox.lastElementChild);
+console.log(projectBox.children);
+
+
+const viewButton = document.getElementById("showBtn");
+
+viewButton.addEventListener("click", function() {
+
+    console.log("Loading...");
+
+    setTimeout(() => {
+        console.log("Project loaded!");
+    }, 2000);
+
+});
+
+addProject.addEventListener("click", function() {
+
+    console.log("BUTTON CLICKED!");
+
+});
+
+const myPromise = new Promise((resolve, reject) => {
+
+    let age = 18;
+
+    if (age >= 18) {
+        resolve("You are allowed!");
+    } else {
+        reject("You are not allowed!");
+    }
+
+});
+
+myPromise
+    .then(result => {
+        console.log(result);
+    })
+    .catch(error => {
+        console.log(error);
+    });
+
+    function welcome() {
+
+    return new Promise(resolve => {
+
+        setTimeout(() => {
+            resolve("Welcome to Susan's Portfolio!");
+        }, 3000);
+
+    });
+
+}
+
+async function showWelcome() {
+
+    const message = await welcome();
+
+    console.log(message);
+
+}
+
+showWelcome();

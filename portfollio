@@ -15,7 +15,7 @@
         <h1 id="title">Susan's Portfolio</h1>
         <button id="changeBtn">Change Background</button>
 
-        <button id="addProject">My New Project</button>
+        <button id="addProject">Add Project</button>
         
     </header>
 
@@ -64,6 +64,13 @@
                 <h3>piano game</h3>
                 <p>A simple HTML game.</p>
             </article>
+
+            <button id="showBtn">Load Project</button>
+
+<div id="projectBox">
+    <h3>Project Status</h3>
+    <p>This project is loading...</p>
+</div>
 
         </section>
 
